@@ -9,8 +9,8 @@
 
 ### 🚀 About Me
 
-- 💡 Solved **1000+ problems** on LeetCode | Graphs • DP • Trees • Backtracking • Binary Search
-- 🏆 Contest rating **1,716** (Top 13% globally) | **500 Days Badge**
+- 💡 Solved **1100+ problems** on LeetCode | Graphs • DP • Trees • Backtracking • Binary Search
+- 🏆 Contest rating **1,950** (Top 4% globally) | **LeetCode Knight**
 - 🎯 **GATE CSE 2026 AIR 6989** | Top 2.7% out of 259,000+ candidates
 - 👨‍🏫 **DSA Instructor** at Invertis University, teaching Java DSA and interview preparation to final-year BCA students
 - 🎓 B.Tech CSE 2026 | CGPA 8.7
